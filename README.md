@@ -42,11 +42,14 @@ One line of code. 60-second setup. Works on any website.
 - [Features](#features)
   - [AI Chat](#-ai-chat)
   - [Voice Calling](#-voice-calling)
+  - [Dedicated Phone Numbers](#-dedicated-phone-numbers)
   - [Live Website Search](#-live-website-search)
   - [AI Artifacts (Generative UI)](#-ai-artifacts-generative-ui)
   - [Artifacts Studio (No-Code Builder)](#-artifacts-studio-no-code-builder)
-  - [Knowledge Engine](#-knowledge-engine)
+  - [Knowledge Engine (Nodes & Crawling)](#-knowledge-engine)
   - [Agent Takeover](#-agent-takeover)
+  - [Team Workspaces & Permissions](#-team-workspaces)
+  - [Advanced Analytics](#-advanced-analytics)
   - [Lead Capture](#-lead-capture)
   - [Custom Branding](#-custom-branding)
   - [Domain Security](#-domain-security)
@@ -57,6 +60,8 @@ One line of code. 60-second setup. Works on any website.
   - [Assistants](#assistants)
   - [Conversations](#conversations)
   - [Leads](#leads)
+  - [Phone Numbers](#phone-numbers-1)
+  - [Team Management](#team-management)
   - [Billing](#billing)
   - [Affiliate](#affiliate)
   - [Settings](#settings)
@@ -86,7 +91,7 @@ Every assistant is powered by advanced large language models with retrieval-augm
 
 ### 🎙️ Voice Calling
 
-Real-time AI voice calls directly in the browser. No phone number needed. No app download.
+Real-time AI voice calls directly in the browser. No hardware needed. No app download.
 
 - **Full-duplex audio** — natural, conversational back-and-forth with interruption handling (barge-in)
 - **Multiple voice personas** — choose from different AI voices to match your brand personality
@@ -95,6 +100,16 @@ Real-time AI voice calls directly in the browser. No phone number needed. No app
 - **Automatic transcription** — all voice conversations are transcribed and logged
 - **Web Audio API visualizer** — real-time audio visualization in the widget during calls
 - **Mute/unmute controls** and call timer
+
+### 📠 Dedicated Phone Numbers
+
+Scale your AI beyond the web widget with professional, carrier-grade telephony.
+
+- **Global Reach** — Purchase dedicated phone numbers in 10+ countries (US, UK, AU, etc.).
+- **Voice Intelligence** — Your AI answers phone calls with the same knowledge and personality as your web assistant.
+- **Minute-based allocation** — Flexible plans for inbound call volume.
+- **Unified Transcript** — Phone conversations appear in your dashboard alongside web chats.
+- **Call Management** — Assign specific assistants to specific phone numbers with one click.
 
 ### 🔍 Live Website Search
 
@@ -144,7 +159,13 @@ Build custom interactive artifacts without writing a single line of code.
 
 ### 🧠 Knowledge Engine
 
-Teach your AI everything about your business using three methods:
+Teach your AI everything about your business using a multi-channel knowledge architecture.
+
+#### 🔗 Knowledge Nodes
+The foundation of your AI’s intelligence. Create modular "blocks" of knowledge that can be manually edited, toggled, or updated.
+- **Manual Overrides** — Create specific responses for targeted questions.
+- **Source Labeling** — Track where each piece of information came from (URL, Doc, or manual).
+- **Block Management** — Enable or disable specific knowledge fragments without re-training the whole AI.
 
 #### Website Crawling
 - Paste your website URL → Chirps crawls and extracts text, navigation, products, FAQs, and metadata
@@ -172,6 +193,24 @@ Seamlessly switch between AI and human in any conversation.
 - **Hand back to AI** when done — the AI continues with full context
 - **Per-conversation toggle** — agent mode is set per conversation, not globally
 - When a human agent is active, the AI stops responding automatically
+
+### 👥 Team Workspaces
+
+Collaborate with your entire organization in a unified environment.
+
+- **Role-Based Access (RBAC)** — Assign Owners, Administrators, and Agents.
+- **Granular Permissions** — Control access to specific features (Billing, Phones, Leads, etc.).
+- **Assistant-level Control** — Grant access to specific assistants while keeping others private.
+- **Unified Billing** — Manage subscription seats and shared resources for the whole team.
+
+### 📊 Advanced Analytics
+
+Deep insights into your AI's performance and customer behavior.
+
+- **Usage Metrics** — Monitor message volume, voice minutes, and lead conversion rates.
+- **Assistant Performance** — Compare how different assistants are performing across different metrics.
+- **Geographic distribution** — Analyze where your visitors are coming from globally.
+- **Real-time charts** — Visualize activity over time with interactive dashboards.
 
 ### 📋 Lead Capture
 
@@ -273,6 +312,21 @@ All leads captured through AI artifacts in one place:
 - Search and filter capabilities
 - Export options
 
+### Phone Numbers
+
+Manage your dedicated AI telephony infrastructure:
+- **Search & Buy** — Find available numbers in supported countries.
+- **Assignment** — Map phone numbers to specific AI assistants.
+- **Usage Tracking** — Monitor included vs. used voice minutes.
+- **Subscription Management** — Manage phone-specific billing and limits.
+
+### Team Management
+
+Administer your workspace users and their capabilities:
+- **Member Invites** — Invite colleagues via email and assign roles.
+- **Permission Control** — Toggle specific feature access per member.
+- **Workspace Settings** — View seat usage and overall team activity.
+
 ### Billing
 
 Manage your subscription directly from the dashboard:
@@ -372,21 +426,18 @@ Your AI assistant now engages every visitor, 24 hours a day, 7 days a week. Moni
 
 | Feature | Free | Starter ($19/mo) | Pro ($49/mo) | Enterprise ($129/mo) |
 |---|---|---|---|---|
-| AI Assistants | 1 | 10 | 50 | Unlimited |
-| AI Messages/month | 50 | 2,000 | 10,000 | 100,000 |
-| Training sessions | 1 | 10 | 50 | Unlimited |
-| Re-crawls | 1 | 10 | 50 | Unlimited |
-| Knowledge Harvest | 1 | 10 | 50 | Unlimited |
-| Max pages per crawl | 5 | 10 | 25 | Unlimited |
-| Max crawl depth | 2 | 5 | 10 | Unlimited |
-| Custom Branding | ❌ | ✅ | ✅ | ✅ |
-| File Upload | ❌ | ✅ | ✅ | ✅ |
-| Voice Calling | ✅ | ✅ | ✅ | ✅ |
-| Conversations & Agent Takeover | ✅ | ✅ | ✅ | ✅ |
-| AI Artifacts | ✅ | ✅ | ✅ | ✅ |
-| Custom Artifacts Studio | ❌ | ✅ | ✅ | ✅ |
+| **AI Assistants** | 1 | 1 | 5 | 20 |
+| **AI Messages/mo** | 20 | 2,000 | 10,000 | 50,000 |
+| **Collaborator Seats** | 1 | 1 | 5 | 20 |
+| **Training/Recrawls** | 1 | 10 | 50 | 500 |
+| **Max Pages/Crawl** | 5 | 10 | 25 | Unlimited |
+| **Custom Branding** | ❌ | ✅ | ✅ | ✅ |
+| **Voice Calling** | ❌ | ✅ | ✅ | ✅ |
+| **Artifacts Studio** | ❌ | ❌ | ✅ | ✅ |
+| **Phone Add-ons** | ✅ | ✅ | ✅ | ✅ |
+| **File Upload** | ❌ | ✅ | ✅ | ✅ |
 
-**Custom plans** available for enterprises requiring custom AI models, dedicated infrastructure, SLA guarantees, SSO/SAML, white-label options, or on-premise deployment. [Contact us →](https://chirps.cc/support)
+**Custom & Reseller plans** available for unlimited assistants, dedicated infrastructure, white-label options, and SSO. [Contact Sales →](mailto:team@monzed.com)
 
 
 
